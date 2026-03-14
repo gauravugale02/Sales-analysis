@@ -1,0 +1,91 @@
+Internship 
+Program
+Company
+BackgroundSyntecxhub is a forward-thinking company
+that bridges learning with practical
+experience. We provide internship projects
+across exciting fields like Web Development,
+UI/UX Design, Frontend & Backend
+Development, Data Science, and more,
+helping students gain real-world skills.
+Our internships offer mentorship, hands-on
+tasks, and exposure to live projects, enabling
+students to enhance their knowledge, build
+confidence, and prepare for successful careers.
+DATA
+Science 
+Instructions 
+Share your internship status on LinkedIn
+and mention @Syntecxhub.
+Upload your entire source code to GitHub,
+creating a repository named:
+Syntecxhub_Project_Name.
+You will receive weekly tasks that must be
+completed and submitted via the
+Submission Form within the given time.
+you are required to complete at least one
+project. Completing multiple projects is
+optional but highly encouraged, as it
+demonstrates initiative and a deeper
+interest in learning.
+Project - 1
+Sales analysis
+Use a r etail /sales da taset t o ans wer business
+questions (t op pr oducts , seasonality).
+Comput e KPIs: t otal r evenue , average or der
+value , top r egions .
+Visualiz e trends , top pr oducts , and pr esen t
+recommenda tions .
+Export a one-pag e summary with charts .
+Example : Link 1,Link 2
+Project - 2
+IPL / Sports data analysis 
+Analyze match / player CSVs to get top
+scorers, strike rates, team win rates.
+Visualize per-season and per-player
+metrics.
+Compare player performance across
+seasons.
+Export visual summary and short insights.
+Example : Link
+Project - 3
+End-to-end capstone
+Pick a da taset (r etail , health, sports , or public
+dataset).
+Perform cleaning, ED A and pr oduce a 1 –2 pag e visual
+report (charts + t ext).
+Demonstr ate reproducible not ebook (code +
+mark down e xplana tions).
+Presen t findings: 3 actionable insigh ts and 2
+visualiza tions .
+Example : Link 1,Link 2,Link 3
+Submission
+Details
+Each task consists of
+three projects. Every
+intern is required to
+complete and submit
+at least one project
+from each task.
+Completing all assigned
+weekly tasks is mandatory to
+successfully finish the
+internship. If an intern fails to
+complete the required
+projects, the internship will be
+considered incomplete, and
+the certificate will not be
+issued.
+Please ensure that all
+completed projects are
+submitted through the
+official Submission Form
+to confirm your successful
+participation in the
+internship program.
+
+ThankYou.
+Get In Touch With Us
++91 63937 80295
+info@syntecxhub.com
+www.syntecxhub.com
